@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=nanoKONTROL2 Mixer
+GenericName=Mixer Configurator
+Comment=Configure the slider, knob and button assignments of the nanoKONTROL2
+Exec=nanomixer-config
+Icon=nanomixer
+Terminal=false
+Categories=AudioVideo;Audio;Settings;Mixer;
+Keywords=nanokontrol;midi;mixer;pipewire;volume;
+StartupNotify=true
+StartupWMClass=nanomixer-config
